@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edgar Manuel Janota - Software Engineer</title> 
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            line-height: 1.5;
+            color: #000;
+            background: #fff;
+            padding: 20px;
+            max-width: 8.5in;
+            margin: 0 auto;
+        }
+
+        .container {
+            background: #fff;
+            padding: 0;
+        }
+
+        .language-toggle {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            background: #f8f9fa;
+            border: 1px solid #dee2e6;
+            color: #333;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.9rem;
+            font-family: Arial, sans-serif;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            z-index: 1000;
+        }
+
+        .language-toggle:hover {
+            background: #e9ecef;
+        }
+
+        .header {
+            text-align: start;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+
+        .name {
+            font-size: 2.2rem;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #000;
+            letter-spacing: 1px;
+        }
+
+        .title {
+            font-size: 1.3rem;
+            font-style: italic;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            font-size: 1rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .contact-item i {
+            width: 16px;
+            color: #000;
+        }
+
+        .section {
+            margin-bottom: 25px;
+        }
+
+        .section-title {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: #000;
+            margin-bottom: 10px;
+            padding-bottom: 3px;
+            border-bottom: 1px solid #000;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .profile-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        .experience-item, .education-item {
+            margin-bottom: 20px;
+        }
+
+        .job-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 5px;
+            flex-wrap: wrap;
+        }
+
+        .job-title {
+            font-size: 1.1rem;
+            font-weight: bold;
+            color: #000;
+        }
+
+        .company {
+            font-size: 1rem;
+            font-style: italic;
+            color: #333;
+            margin-top: 2px;
+        }
+
+        .date {
+            font-size: 1rem;
+            color: #000;
+            font-weight: bold;
+            white-space: nowrap;
+        }
+
+        .job-description {
+            list-style: none;
+            margin-top: 8px;
+            margin-left: 15px;
+        }
+
+        .job-description li {
+            margin-bottom: 4px;
+            position: relative;
+            font-size: 1rem;
+            line-height: 1.5;
+        }
+
+        .job-description li::before {
+            content: '•';
+            position: absolute;
+            left: -15px;
+            color: #000;
+            font-weight: bold;
+        }
+
+        .skills-section {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .skill-category {
+            margin-bottom: 15px;
+        }
+
+        .skill-category h4 {
+            font-size: 1rem;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #000;
+        }
+
+        .skill-list {
+            font-size: 1rem;
+            line-height: 1.4;
+        }
+
+        .languages-section {
+            display: flex;
+            gap: 40px;
+        }
+
+        .language-item {
+            font-size: 1rem;
+        }
+
+        .language-name {
+            font-weight: bold;
+            color: #000;
+        }
+
+        .language-level {
+            color: #333;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 15px;
+                font-size: 0.95rem;
+            }
+
+            .name {
+                font-size: 1.8rem;
+            }
+
+            .title {
+                font-size: 1.1rem;
+            }
+
+            .contact-info {
+                flex-direction: column;
+                gap: 10px;
+                align-items: center;
+            }
+
+            .job-header {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 5px;
+            }
+
+            .skills-section {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+
+            .languages-section {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .language-toggle {
+                position: relative;
+                top: 0;
+                right: 0;
+                margin-bottom: 20px;
+                float: right;
+            }
+        }
+
+        /* Print Styles */
+        @media print {
+            body {
+                padding: 0;
+                max-width: none;
+                font-size: 11pt;
+                line-height: 1.4;
+            }
+
+            .language-toggle {
+                display: none;
+            }
+
+            .section {
+                page-break-inside: avoid;
+                margin-bottom: 20px;
+            }
+
+            .experience-item, .education-item {
+                page-break-inside: avoid;
+            }
+
+            .contact-info {
+                gap: 20px;
+            }
+        }
+
+        @page {
+            margin: 0.5in;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <button class="language-toggle" onclick="toggleLanguage()">
+            <i class="fas fa-globe"></i> <span data-key="language-toggle">English</span>
+        </button>
+        
+        <header class="header">
+            <h1 class="name">Edgar Manuel Janota</h1>
+            <h2 class="title">Fullstack Developer</h2>
+            
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>eddiendulo@gmail.com</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <span>+244 925 885 405</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span>Angola/Luanda</span>
+                </div>
+                <div class="contact-item">
+                    <i class="fab fa-github"></i>
+                    <span>github.com/ndulomk</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="section">
+                <h3 class="section-title" data-key="profile-title">Perfil</h3>
+                <p class="profile-text" data-key="profile-text">
+                    Fullstack Developer especializado em desenvolvimento de APIs RESTful e arquiteturas 
+                    distribuídas. Experiência sólida com TypeScript, Golang, Node.js e containerização com Docker. 
+                    Competente em DevOps, incluindo deploy e orquestração de aplicações. Histórico comprovado na 
+                    construção de sistemas escaláveis e aplicações SaaS completas, com conhecimentos abrangentes 
+                    em bancos de dados relacionais e não-relacionais.
+                </p>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="experience-title">Experiência Profissional</h3>
+                
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title" data-key="job1-title">Backend Developer & DevOps</div>
+                            <div class="company">Calunga Soft</div>
+                        </div>
+                        <div class="date" data-key="job1-date">06/2024 – presente</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="job1-desc1">Desenvolveu APIs RESTful robustas em Golang e TypeScript, implementando arquiteturas de microserviços escaláveis.</li>
+                        <li data-key="job1-desc2">Implementou containerização com Docker e orquestrou deploys de aplicações em ambientes de produção.</li>
+                        <li data-key="job1-desc3">Criou aplicação SaaS offline-first usando IndexedDB, otimizando performance com estruturas de dados relacionais simuladas.</li>
+                        <li data-key="job1-desc4">Gerenciou infraestrutura e pipelines CI/CD, garantindo deploy contínuo e monitoramento de aplicações.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title" data-key="job2-title">Full Stack Developer & UI/UX Designer</div>
+                            <div class="company">Softwise</div>
+                        </div>
+                        <div class="date" data-key="job2-date">04/2022 – 02/2024</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="job2-desc1">Arquitetou e desenvolveu sistema completo de gestão farmacêutica, desde modelagem PostgreSQL até interfaces React responsivas.</li>
+                        <li data-key="job2-desc2">Implementou APIs REST com Node.js/Express, seguindo princípios SOLID e padrões de Clean Architecture.</li>
+                        <li data-key="job2-desc3">Colaborou em design UI/UX e processos de recursos humanos, demonstrando versatilidade multidisciplinar.</li>
+                    </ul>
+                </div>
+
+                <div class="experience-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title" data-key="job3-title">Estagiário de TI</div>
+                            <div class="company">Inefor Corporation</div>
+                        </div>
+                        <div class="date" data-key="job3-date">02/2024 – 06/2024</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="job3-desc1">Adquiriu experiência em infraestrutura de TI, incluindo montagem de hardware, configuração de redes e suporte técnico.</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="education-title">Educação</h3>
+                
+                <div class="education-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title" data-key="education-degree">Curso Técnico em Ciência da Computação</div>
+                            <div class="company">Instituto Médio Industrial de Luanda</div>
+                        </div>
+                        <div class="date" data-key="education-date">09/2021 – 06/2025</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="skills-title">Competências Técnicas</h3>
+                
+                <div class="skills-section">
+                    <div class="skill-category">
+                        <h4 data-key="backend-title">Backend & APIs</h4>
+                        <div class="skill-list" data-key="backend-skills">
+                            Golang, TypeScript, Node.js, Express.js, REST APIs, Microserviços, Clean Architecture
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="devops-title">DevOps & Infraestrutura</h4>
+                        <div class="skill-list" data-key="devops-skills">
+                            Docker, Containerização, CI/CD, Deploy Automation, Monitoramento de Aplicações
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="databases-title">Bancos de Dados</h4>
+                        <div class="skill-list" data-key="databases-skills">
+                            PostgreSQL, MySQL, MongoDB, SQLite, IndexedDB, Modelagem Relacional
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="frontend-title">Frontend (Secundário)</h4>
+                        <div class="skill-list" data-key="frontend-skills">
+                            React.js, Vite, Tailwind CSS, Bootstrap, UI/UX Design
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="tools-title">Ferramentas & Metodologias</h4>
+                        <div class="skill-list" data-key="tools-skills">
+                            Git/GitHub, SOLID Principles, Agile, Unit Testing, Distributed Systems
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="platforms-title">Plataformas</h4>
+                        <div class="skill-list" data-key="platforms-skills">
+                            Linux, Render, SaaS Architecture, Cloud Services
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="languages-title">Idiomas</h3>
+                
+                <div class="languages-section">
+                    <div class="language-item">
+                        <span class="language-name" data-key="portuguese">Português</span> – 
+                        <span class="language-level" data-key="fluent">Nativo</span>
+                    </div>
+                    <div class="language-item">
+                        <span class="language-name" data-key="english">Inglês</span> – 
+                        <span class="language-level" data-key="intermediate">Intermediário (B2)</span>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
