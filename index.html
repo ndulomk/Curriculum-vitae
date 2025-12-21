@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Edgar Manuel Janota - Software Engineer</title> 
+    <title>Edgar Manuel Janota - Fullstack Developer</title> 
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <style>
         * {
@@ -110,7 +110,7 @@
             margin-bottom: 10px;
         }
 
-        .experience-item, .education-item {
+        .experience-item, .education-item, .project-item {
             margin-bottom: 20px;
         }
 
@@ -203,6 +203,17 @@
             color: #333;
         }
 
+        .achievement-badge {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 2px 8px;
+            border-radius: 3px;
+            font-size: 0.85rem;
+            margin-left: 8px;
+            font-weight: normal;
+        }
+
         /* Responsive Design */
         @media (max-width: 768px) {
             body {
@@ -267,12 +278,18 @@
                 margin-bottom: 20px;
             }
 
-            .experience-item, .education-item {
+            .experience-item, .education-item, .project-item {
                 page-break-inside: avoid;
             }
 
             .contact-info {
                 gap: 20px;
+            }
+
+            .achievement-badge {
+                border: 1px solid #000;
+                background: #fff;
+                color: #000;
             }
         }
 
@@ -289,7 +306,7 @@
         
         <header class="header">
             <h1 class="name">Edgar Manuel Janota</h1>
-            <h2 class="title">Fullstack Developer</h2>
+            <h2 class="title">Fullstack Developer & Solutions Architect</h2>
             
             <div class="contact-info">
                 <div class="contact-item">
@@ -315,12 +332,22 @@
             <section class="section">
                 <h3 class="section-title" data-key="profile-title">Perfil</h3>
                 <p class="profile-text" data-key="profile-text">
-                    Fullstack Developer especializado em desenvolvimento de APIs RESTful e arquiteturas 
-                    distribuídas. Experiência sólida com TypeScript, Golang, Node.js e containerização com Docker. 
-                    Competente em DevOps, incluindo deploy e orquestração de aplicações. Histórico comprovado na 
-                    construção de sistemas escaláveis e aplicações SaaS completas, com conhecimentos abrangentes 
-                    em bancos de dados relacionais e não-relacionais.
+                    Fullstack Developer especializado em arquitetura de sistemas distribuídos e microserviços escaláveis. 
+                    Expertise comprovada em Domain-Driven Design (DDD), Event-Driven Architecture e Clean Architecture. Co-Fundador 
+                    da MODRESS, startup vencedora de competição patrocinada pelo Banco Nacional de Angola. Histórico sólido em 
+                    construir sistemas enterprise completos, implementar pipelines CI/CD complexas e liderar projetos de alto impacto. 
+                    Proficiente em otimizações avançadas de Node.js (worker threads, streaming) e gestão de infraestrutura cloud.
                 </p>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="key-achievements">Conquistas-Chave</h3>
+                <ul class="job-description">
+                    <li data-key="achievement1">Co-Fundador & Tech Lead da MODRESS - Startup vencedora de competição BNA, marketplace de moda angolano em fase de lançamento</li>
+                    <li data-key="achievement2">Arquitetou 5+ sistemas enterprise em produção com 99.9% uptime e deploy automatizado</li>
+                    <li data-key="achievement3">Implementou pipelines CI/CD end-to-end com testes automatizados e deploy contínuo em VPS</li>
+                    <li data-key="achievement4">Desenvolveu sistema offline-first com sincronização complexa processando 10k+ transações/dia</li>
+                </ul>
             </section>
 
             <section class="section">
@@ -329,16 +356,18 @@
                 <div class="experience-item">
                     <div class="job-header">
                         <div>
-                            <div class="job-title" data-key="job1-title">Backend Developer & DevOps</div>
+                            <div class="job-title" data-key="job1-title">Fullstack Developer & DevOps Engineer</div>
                             <div class="company">Calunga Soft</div>
                         </div>
                         <div class="date" data-key="job1-date">06/2024 – presente</div>
                     </div>
                     <ul class="job-description">
-                        <li data-key="job1-desc1">Desenvolveu APIs RESTful robustas em Golang e TypeScript, implementando arquiteturas de microserviços escaláveis.</li>
-                        <li data-key="job1-desc2">Implementou containerização com Docker e orquestrou deploys de aplicações em ambientes de produção.</li>
-                        <li data-key="job1-desc3">Criou aplicação SaaS offline-first usando IndexedDB, otimizando performance com estruturas de dados relacionais simuladas.</li>
-                        <li data-key="job1-desc4">Gerenciou infraestrutura e pipelines CI/CD, garantindo deploy contínuo e monitoramento de aplicações.</li>
+                        <li data-key="job1-desc1">Arquitetou e desenvolveu sistema de faturação enterprise offline-first com React e Laravel, posteriormente reescrito em Node.js/Fastify com ganhos de 40% em performance</li>
+                        <li data-key="job1-desc2">Construiu sistema de contabilidade completo (módulos RH, técnico de contas, lançamentos, conciliação bancária) com processamento streaming de CSV/SAFT para milhares de registros</li>
+                        <li data-key="job1-desc3">Desenvolveu plataforma ecommerce com NestJS aplicando DDD, Result Pattern e arquitetura hexagonal, implementando eventos de domínio e agregados consistentes</li>
+                        <li data-key="job1-desc4">Implementou pipelines CI/CD completas com testes automatizados, deploy zero-downtime em VPS e monitoramento proativo (Prometheus/Grafana)</li>
+                        <li data-key="job1-desc5">Gerenciou infraestrutura cloud (VPS corporativa), otimizando Nginx para upload de milhares de imagens com processamento de buffer e caching estratégico</li>
+                        <li data-key="job1-desc6">Aplicou otimizações avançadas: worker threads para processamento paralelo, iterators assíncronos, connection pooling e estratégias de cache multinível</li>
                     </ul>
                 </div>
 
@@ -351,9 +380,9 @@
                         <div class="date" data-key="job2-date">04/2022 – 02/2024</div>
                     </div>
                     <ul class="job-description">
-                        <li data-key="job2-desc1">Arquitetou e desenvolveu sistema completo de gestão farmacêutica, desde modelagem PostgreSQL até interfaces React responsivas.</li>
-                        <li data-key="job2-desc2">Implementou APIs REST com Node.js/Express, seguindo princípios SOLID e padrões de Clean Architecture.</li>
-                        <li data-key="job2-desc3">Colaborou em design UI/UX e processos de recursos humanos, demonstrando versatilidade multidisciplinar.</li>
+                        <li data-key="job2-desc1">Arquitetou sistema completo de gestão farmacêutica com modelagem PostgreSQL otimizada, APIs REST seguindo princípios SOLID e interfaces React responsivas</li>
+                        <li data-key="job2-desc2">Implementou Clean Architecture com separação clara de camadas (domain, application, infrastructure), dependency injection e inversão de controle</li>
+                        <li data-key="job2-desc3">Desenvolveu portfolio CMS totalmente customizável permitindo usuários ajustarem layout, footer, SEO sem código, com preview real-time</li>
                     </ul>
                 </div>
 
@@ -366,8 +395,118 @@
                         <div class="date" data-key="job3-date">02/2024 – 06/2024</div>
                     </div>
                     <ul class="job-description">
-                        <li data-key="job3-desc1">Adquiriu experiência em infraestrutura de TI, incluindo montagem de hardware, configuração de redes e suporte técnico.</li>
+                        <li data-key="job3-desc1">Adquiriu experiência em infraestrutura de TI, montagem de hardware, configuração de redes e resolução de problemas técnicos complexos</li>
                     </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="projects-title">Projetos & Empreendimentos</h3>
+                
+                <div class="project-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">MODRESS <span class="achievement-badge" data-key="badge-founder">Co-Founder</span></div>
+                            <div class="company" data-key="modress-desc">Marketplace de Moda Angolano - Vencedor Competição BNA</div>
+                        </div>
+                        <div class="date">2025</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="modress-item1">Plataforma marketplace conectando criadores, consumidores e influenciadores do mercado de moda angolano</li>
+                        <li data-key="modress-item2">Stack: TypeScript, React, Node.js/Fastify, PostgreSQL, Docker, CI/CD</li>
+                        <li data-key="modress-item3">Arquitetura event-driven com microsserviços desacoplados, cache distribuído e filas de mensagens</li>
+                    </ul>
+                </div>
+
+                <div class="project-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">InstantPay</div>
+                            <div class="company" data-key="instantpay-desc">Sistema de Pagamentos Instantâneos</div>
+                        </div>
+                        <div class="date">2025</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="instantpay-item1">Arquitetura de microserviços distribuídos event-driven com TypeScript/Node.js</li>
+                        <li data-key="instantpay-item2">Implementação de SAGA pattern para transações distribuídas e eventual consistency</li>
+                        <li data-key="instantpay-item3">Message brokers (RabbitMQ/Redis), circuit breakers e retry strategies para resiliência</li>
+                    </ul>
+                </div>
+
+                <div class="project-item">
+                    <div class="job-header">
+                        <div>
+                            <div class="job-title">Formsao</div>
+                            <div class="company" data-key="formsao-desc">SaaS Gratuito para Criação de Briefings</div>
+                        </div>
+                        <div class="date">2024</div>
+                    </div>
+                    <ul class="job-description">
+                        <li data-key="formsao-item1">Plataforma SaaS multi-tenant para criação colaborativa de briefings e documentação de projetos</li>
+                        <li data-key="formsao-item2">Stack: React, TypeScript, Node.js, PostgreSQL com row-level security para isolamento de tenants</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section class="section">
+                <h3 class="section-title" data-key="skills-title">Competências Técnicas</h3>
+                
+                <div class="skills-section">
+                    <div class="skill-category">
+                        <h4 data-key="architecture-title">Arquitetura & Design</h4>
+                        <div class="skill-list" data-key="architecture-skills">
+                            Domain-Driven Design (DDD), Clean Architecture, Event-Driven Architecture, Microservices, CQRS, SAGA Pattern, Hexagonal Architecture, Result Pattern
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="backend-title">Backend & APIs</h4>
+                        <div class="skill-list" data-key="backend-skills">
+                            TypeScript, Node.js, Fastify, NestJS, Golang, Express.js, REST APIs, GraphQL, WebSockets, Dependency Injection, OOP, Functional Programming
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="devops-title">DevOps & Cloud</h4>
+                        <div class="skill-list" data-key="devops-skills">
+                            Docker, CI/CD Pipelines, GitHub Actions, VPS Management, Nginx, Linux Server Admin, Zero-Downtime Deployment, Monitoring (Prometheus/Grafana)
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="databases-title">Bancos de Dados</h4>
+                        <div class="skill-list" data-key="databases-skills">
+                            PostgreSQL, MySQL, MongoDB, Redis, IndexedDB, ACID Transactions, Connection Pooling, Query Optimization, Data Modeling
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="performance-title">Performance & Otimização</h4>
+                        <div class="skill-list" data-key="performance-skills">
+                            Worker Threads, Async Iterators, Streaming (CSV/Files), Buffer Management, Event Loop Optimization, Caching Strategies, N+1 Query Prevention
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="frontend-title">Frontend</h4>
+                        <div class="skill-list" data-key="frontend-skills">
+                            React.js, TypeScript, Vite, Tailwind CSS, State Management, Custom Hooks, Responsive Design, SEO Optimization
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="messaging-title">Messaging & Integration</h4>
+                        <div class="skill-list" data-key="messaging-skills">
+                            RabbitMQ, Redis Pub/Sub, Message Queues, Event Sourcing, Circuit Breakers, Retry Strategies
+                        </div>
+                    </div>
+
+                    <div class="skill-category">
+                        <h4 data-key="tools-title">Ferramentas & Metodologias</h4>
+                        <div class="skill-list" data-key="tools-skills">
+                            Git/GitHub, SOLID Principles, TDD, Unit/Integration Testing, Code Review, Agile, Technical Documentation
+                        </div>
+                    </div>
                 </div>
             </section>
 
@@ -377,58 +516,10 @@
                 <div class="education-item">
                     <div class="job-header">
                         <div>
-                            <div class="job-title" data-key="education-degree">Curso Técnico em Ciência da Computação</div>
+                            <div class="job-title" data-key="education-degree">Curso Técnico em Técnico de informática</div>
                             <div class="company">Instituto Médio Industrial de Luanda</div>
                         </div>
                         <div class="date" data-key="education-date">09/2021 – 06/2025</div>
-                    </div>
-                </div>
-            </section>
-
-            <section class="section">
-                <h3 class="section-title" data-key="skills-title">Competências Técnicas</h3>
-                
-                <div class="skills-section">
-                    <div class="skill-category">
-                        <h4 data-key="backend-title">Backend & APIs</h4>
-                        <div class="skill-list" data-key="backend-skills">
-                            Golang, TypeScript, Node.js, Express.js, REST APIs, Microserviços, Clean Architecture
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4 data-key="devops-title">DevOps & Infraestrutura</h4>
-                        <div class="skill-list" data-key="devops-skills">
-                            Docker, Containerização, CI/CD, Deploy Automation, Monitoramento de Aplicações
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4 data-key="databases-title">Bancos de Dados</h4>
-                        <div class="skill-list" data-key="databases-skills">
-                            PostgreSQL, MySQL, MongoDB, SQLite, IndexedDB, Modelagem Relacional
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4 data-key="frontend-title">Frontend (Secundário)</h4>
-                        <div class="skill-list" data-key="frontend-skills">
-                            React.js, Vite, Tailwind CSS, Bootstrap, UI/UX Design
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4 data-key="tools-title">Ferramentas & Metodologias</h4>
-                        <div class="skill-list" data-key="tools-skills">
-                            Git/GitHub, SOLID Principles, Agile, Unit Testing, Distributed Systems
-                        </div>
-                    </div>
-
-                    <div class="skill-category">
-                        <h4 data-key="platforms-title">Plataformas</h4>
-                        <div class="skill-list" data-key="platforms-skills">
-                            Linux, Render, SaaS Architecture, Cloud Services
-                        </div>
                     </div>
                 </div>
             </section>
@@ -443,13 +534,218 @@
                     </div>
                     <div class="language-item">
                         <span class="language-name" data-key="english">Inglês</span> – 
-                        <span class="language-level" data-key="intermediate">Intermediário (B2)</span>
+                        <span class="language-level" data-key="intermediate">Intermediário/Avançado (B2/C1)</span>
                     </div>
                 </div>
             </section>
         </main>
     </div>
 
-    <script src="./main.js"></script>
+    <script>
+        const translations = {
+            pt: {
+                'language-toggle': 'English',
+                'profile-title': 'Perfil',
+                'profile-text': 'Fullstack Developer especializado em arquitetura de sistemas distribuídos e microserviços escaláveis. Expertise comprovada em Domain-Driven Design (DDD), Event-Driven Architecture e Clean Architecture. Fundador da MODRESS, startup vencedora de competição patrocinada pelo Banco Nacional de Angola. Histórico sólido em construir sistemas enterprise completos, implementar pipelines CI/CD complexas e liderar projetos de alto impacto. Proficiente em otimizações avançadas de Node.js (worker threads, streaming) e gestão de infraestrutura cloud.',
+                'key-achievements': 'Conquistas-Chave',
+                'achievement1': 'Fundador & Tech Lead da MODRESS - Startup vencedora de competição BNA, marketplace de moda angolano em fase de lançamento',
+                'achievement2': 'Arquitetou 5+ sistemas enterprise em produção com 99.9% uptime e deploy automatizado',
+                'achievement3': 'Implementou pipelines CI/CD end-to-end com testes automatizados e deploy contínuo em VPS',
+                'achievement4': 'Desenvolveu sistema offline-first com sincronização complexa processando 10k+ transações/dia',
+                'experience-title': 'Experiência Profissional',
+                'job1-title': 'Fullstack Developer & DevOps Engineer',
+                'job1-date': '06/2024 – presente',
+                'job1-desc1': 'Arquitetou e desenvolveu sistema de faturação enterprise offline-first com React e Laravel, posteriormente reescrito em Node.js/Fastify com ganhos de 40% em performance',
+                'job1-desc2': 'Construiu sistema de contabilidade completo (módulos RH, técnico de contas, lançamentos, conciliação bancária) com processamento streaming de CSV/SAFT para milhares de registros',
+                'job1-desc3': 'Desenvolveu plataforma ecommerce com NestJS aplicando DDD, Result Pattern e arquitetura hexagonal, implementando eventos de domínio e agregados consistentes',
+                'job1-desc4': 'Implementou pipelines CI/CD completas com testes automatizados, deploy zero-downtime em VPS e monitoramento proativo (Prometheus/Grafana)',
+                'job1-desc5': 'Gerenciou infraestrutura cloud (VPS corporativa), otimizando Nginx para upload de milhares de imagens com processamento de buffer e caching estratégico',
+                'job1-desc6': 'Aplicou otimizações avançadas: worker threads para processamento paralelo, iterators assíncronos, connection pooling e estratégias de cache multinível',
+                'job2-title': 'Full Stack Developer & UI/UX Designer',
+                'job2-date': '04/2022 – 02/2024',
+                'job2-desc1': 'Arquitetou sistema completo de gestão farmacêutica com modelagem PostgreSQL otimizada, APIs REST seguindo princípios SOLID e interfaces React responsivas',
+                'job2-desc2': 'Implementou Clean Architecture com separação clara de camadas (domain, application, infrastructure), dependency injection e inversão de controle',
+                'job2-desc3': 'Desenvolveu portfolio CMS totalmente customizável permitindo usuários ajustarem layout, footer, SEO sem código, com preview real-time',
+                'job3-title': 'Estagiário de TI',
+                'job3-date': '02/2024 – 06/2024',
+                'job3-desc1': 'Adquiriu experiência em infraestrutura de TI, montagem de hardware, configuração de redes e resolução de problemas técnicos complexos',
+                'projects-title': 'Projetos & Empreendimentos',
+                'badge-founder': 'Co-Fundador',
+                'modress-desc': 'Marketplace de Moda Angolano - Vencedor Competição BNA',
+                'modress-item1': 'Plataforma marketplace conectando criadores, consumidores e influenciadores do mercado de moda angolano',
+                'modress-item2': 'Stack: TypeScript, React, Node.js/Fastify, PostgreSQL, Docker, CI/CD',
+                'modress-item3': 'Arquitetura event-driven com microsserviços desacoplados, cache distribuído e filas de mensagens',
+                'instantpay-desc': 'Sistema de Pagamentos Instantâneos',
+                'instantpay-item1': 'Arquitetura de microserviços distribuídos event-driven com TypeScript/Node.js',
+                'instantpay-item2': 'Implementação de SAGA pattern para transações distribuídas e eventual consistency',
+                'instantpay-item3': 'Message brokers (RabbitMQ/Redis), circuit breakers e retry strategies para resiliência',
+                'formsao-desc': 'SaaS Gratuito para Criação de Briefings',
+                'formsao-item1': 'Plataforma SaaS multi-tenant para criação colaborativa de briefings e documentação de projetos',
+                'formsao-item2': 'Stack: React, TypeScript, Node.js, PostgreSQL com row-level security para isolamento de tenants',
+                'education-title': 'Educação',
+                'education-degree': 'Curso Técnico em Técnico de informática',
+                'education-date': '09/2021 – 06/2025',
+                'skills-title': 'Competências Técnicas',
+                'architecture-title': 'Arquitetura & Design',
+                'architecture-skills': 'Domain-Driven Design (DDD), Clean Architecture, Event-Driven Architecture, Microservices, CQRS, SAGA Pattern, Hexagonal Architecture, Result Pattern',
+                'backend-title': 'Backend & APIs',
+                'backend-skills': 'TypeScript, Node.js, Fastify, NestJS, Golang, Express.js, REST APIs, GraphQL, WebSockets, Dependency Injection, OOP, Functional Programming',
+                'devops-title': 'DevOps & Cloud',
+                'devops-skills': 'Docker, CI/CD Pipelines, GitHub Actions, VPS Management, Nginx, Linux Server Admin, Zero-Downtime Deployment, Monitoring (Prometheus/Grafana)',
+                'databases-title': 'Bancos de Dados',
+                'databases-skills': 'PostgreSQL, MySQL, MongoDB, Redis, IndexedDB, ACID Transactions, Connection Pooling, Query Optimization, Data Modeling',
+                'performance-title': 'Performance & Otimização',
+                'performance-skills': 'Worker Threads, Async Iterators, Streaming (CSV/Files), Buffer Management, Event Loop Optimization, Caching Strategies, N+1 Query Prevention',
+                'frontend-title': 'Frontend',
+                'frontend-skills': 'React.js, TypeScript, Vite, Tailwind CSS, State Management, Custom Hooks, Responsive Design, SEO Optimization',
+                'messaging-title': 'Messaging & Integration',
+                'messaging-skills': 'RabbitMQ, Redis Pub/Sub, Message Queues, Event Sourcing, Circuit Breakers, Retry Strategies',
+                'tools-title': 'Ferramentas & Metodologias',
+                'tools-skills': 'Git/GitHub, SOLID Principles, TDD, Unit/Integration Testing, Code Review, Agile, Technical Documentation',
+                'languages-title': 'Idiomas',
+                'portuguese': 'Português',
+                'english': 'Inglês',
+                'fluent': 'Nativo',
+                'intermediate': 'Intermediário/Avançado (B2/C1)'
+            },
+            en: {
+                'language-toggle': 'Português',
+                'profile-title': 'Profile',
+                'profile-text': 'Fullstack Developer specialized in distributed systems architecture and scalable microservices. Proven expertise in Domain-Driven Design (DDD), Event-Driven Architecture, and Clean Architecture. Co-Founder of MODRESS, a startup that won a competition sponsored by the National Bank of Angola. Solid track record in building complete enterprise systems, implementing complex CI/CD pipelines, and leading high-impact projects. Proficient in advanced Node.js optimizations (worker threads, streaming) and cloud infrastructure management.',
+                'key-achievements': 'Key Achievements',
+                'achievement1': 'Co-Founder & Tech Lead of MODRESS - BNA competition winner, Angolan fashion marketplace in launch phase',
+                'achievement2': 'Architected 5+ enterprise systems in production with 99.9% uptime and automated deployment',
+                'achievement3': 'Implemented end-to-end CI/CD pipelines with automated testing and continuous deployment to VPS',
+                'achievement4': 'Developed offline-first system with complex synchronization processing 10k+ transactions/day',
+                'experience-title': 'Professional Experience',
+                'job1-title': 'Fullstack Developer & DevOps Engineer',
+                'job1-date': '06/2024 – present',
+                'job1-desc1': 'Architected and developed offline-first enterprise invoicing system with React and Laravel, later rewritten in Node.js/Fastify achieving 40% performance improvement',
+                'job1-desc2': 'Built complete accounting system (HR modules, account technician, entries, bank reconciliation) with streaming CSV/SAFT processing for thousands of records',
+                'job1-desc3': 'Developed ecommerce platform with NestJS applying DDD, Result Pattern and hexagonal architecture, implementing domain events and consistent aggregates',
+                'job1-desc4': 'Implemented complete CI/CD pipelines with automated testing, zero-downtime VPS deployment and proactive monitoring (Prometheus/Grafana)',
+                'job1-desc5': 'Managed cloud infrastructure (corporate VPS), optimizing Nginx for uploading thousands of images with buffer processing and strategic caching',
+                'job1-desc6': 'Applied advanced optimizations: worker threads for parallel processing, async iterators, connection pooling and multi-level cache strategies',
+                'job2-title': 'Full Stack Developer & UI/UX Designer',
+                'job2-date': '04/2022 – 02/2024',
+                'job2-desc1': 'Architected complete pharmacy management system with optimized PostgreSQL modeling, REST APIs following SOLID principles and responsive React interfaces',
+                'job2-desc2': 'Implemented Clean Architecture with clear layer separation (domain, application, infrastructure), dependency injection and inversion of control',
+                'job2-desc3': 'Developed fully customizable portfolio CMS allowing users to adjust layout, footer, SEO without code, with real-time preview',
+                'job3-title': 'IT Intern',
+                'job3-date': '02/2024 – 06/2024',
+                'job3-desc1': 'Gained experience in IT infrastructure, hardware assembly, network configuration and complex technical problem solving',
+                'projects-title': 'Projects & Ventures',
+                'badge-founder': 'Co-Founder',
+                'modress-desc': 'Angolan Fashion Marketplace - BNA Competition Winner',
+                'modress-item1': 'Marketplace platform connecting creators, consumers and influencers in the Angolan fashion market',
+                'modress-item2': 'Stack: TypeScript, React, Node.js/Fastify, PostgreSQL, Docker, CI/CD',
+                'modress-item3': 'Event-driven architecture with decoupled microservices, distributed cache and message queues',
+                'instantpay-desc': 'Instant Payment System',
+                'instantpay-item1': 'Event-driven distributed microservices architecture with TypeScript/Node.js',
+                'instantpay-item2': 'SAGA pattern implementation for distributed transactions and eventual consistency',
+                'instantpay-item3': 'Message brokers (RabbitMQ/Redis), circuit breakers and retry strategies for resilience',
+                'formsao-desc': 'Free SaaS for Briefing Creation',
+                'formsao-item1': 'Multi-tenant SaaS platform for collaborative briefing creation and project documentation',
+                'formsao-item2': 'Stack: React, TypeScript, Node.js, PostgreSQL with row-level security for tenant isolation',
+                'education-title': 'Education',
+                'education-degree': 'Technical Degree in Computer Technician',
+                'education-date': '09/2021 – 06/2025',
+                'skills-title': 'Technical Skills',
+                'architecture-title': 'Architecture & Design',
+                'architecture-skills': 'Domain-Driven Design (DDD), Clean Architecture, Event-Driven Architecture, Microservices, CQRS, SAGA Pattern, Hexagonal Architecture, Result Pattern',
+                'backend-title': 'Backend & APIs',
+                'backend-skills': 'TypeScript, Node.js, Fastify, NestJS, Golang, Express.js, REST APIs, GraphQL, WebSockets, Dependency Injection, OOP, Functional Programming',
+                'devops-title': 'DevOps & Cloud',
+                'devops-skills': 'Docker, CI/CD Pipelines, GitHub Actions, VPS Management, Nginx, Linux Server Admin, Zero-Downtime Deployment, Monitoring (Prometheus/Grafana)',
+                'databases-title': 'Databases',
+                'databases-skills': 'PostgreSQL, MySQL, MongoDB, Redis, IndexedDB, ACID Transactions, Connection Pooling, Query Optimization, Data Modeling',
+                'performance-title': 'Performance & Optimization',
+                'performance-skills': 'Worker Threads, Async Iterators, Streaming (CSV/Files), Buffer Management, Event Loop Optimization, Caching Strategies, N+1 Query Prevention',
+                'frontend-title': 'Frontend',
+                'frontend-skills': 'React.js, TypeScript, Vite, Tailwind CSS, State Management, Custom Hooks, Responsive Design, SEO Optimization',
+                'messaging-title': 'Messaging & Integration',
+                'messaging-skills': 'RabbitMQ, Redis Pub/Sub, Message Queues, Event Sourcing, Circuit Breakers, Retry Strategies',
+                'tools-title': 'Tools & Methodologies',
+                'tools-skills': 'Git/GitHub, SOLID Principles, TDD, Unit/Integration Testing, Code Review, Agile, Technical Documentation',
+                'languages-title': 'Languages',
+                'portuguese': 'Portuguese',
+                'english': 'English',
+                'fluent': 'Native',
+                'intermediate': 'Intermediate/Advanced (B2/C1)'
+            }
+        };
+
+        let currentLanguage = 'pt';
+
+        function toggleLanguage() {
+            currentLanguage = currentLanguage === 'pt' ? 'en' : 'pt';
+            updateTexts();
+            document.documentElement.lang = currentLanguage === 'pt' ? 'pt-BR' : 'en-US';
+            document.body.style.opacity = '0.9';
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        }
+
+        function updateTexts() {
+            const elements = document.querySelectorAll('[data-key]');
+            elements.forEach(element => {
+                const key = element.getAttribute('data-key');
+                if (translations[currentLanguage][key]) {
+                    element.textContent = translations[currentLanguage][key];
+                }
+            });
+        }
+
+        function detectBrowserLanguage() {
+            const browserLang = navigator.language || navigator.userLanguage;
+            if (browserLang.startsWith('en')) {
+                currentLanguage = 'en';
+                updateTexts();
+                document.documentElement.lang = 'en-US';
+            }
+        }
+
+        function printResume() {
+            if (currentLanguage === 'pt') {
+                const userConfirm = confirm('Deseja imprimir em inglês para aplicações internacionais?');
+                if (userConfirm) {
+                    toggleLanguage();
+                    setTimeout(() => window.print(), 100);
+                    return;
+                }
+            }
+            window.print();
+        }
+
+        document.addEventListener('DOMContentLoaded', function() {
+            detectBrowserLanguage();
+            
+            document.addEventListener('keydown', function(e) {
+                if (e.ctrlKey && e.key === 'l') {
+                    e.preventDefault();
+                    toggleLanguage();
+                }
+                if (e.ctrlKey && e.key === 'p') {
+                    e.preventDefault();
+                    printResume();
+                }
+            });
+
+            const style = document.createElement('style');
+            style.textContent = `
+                [data-key] {
+                    transition: opacity 0.15s ease;
+                }
+                body {
+                    transition: opacity 0.15s ease;
+                }
+            `;
+            document.head.appendChild(style);
+            
+            console.log('Currículo carregado. Atalhos: Ctrl+L (idioma), Ctrl+P (imprimir)');
+            console.log('Stack: Fullstack Developer - DDD, Microservices, Event-Driven Architecture');
+        });
+    </script>
 </body>
 </html>
